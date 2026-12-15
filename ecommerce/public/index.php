@@ -27,6 +27,11 @@ function page($vue, $donnees = []) {
 
 Flight::route('/', function() {
     page('home', ['titre' => 'Accueil']);
+    // page('/produit', ['titre' => 'Produit']);
+});
+Flight::route('/produit', function() {
+    // page('home', ['titre' => 'Accueil']);
+    page('produit', ['titre' => 'Produit']);
 });
 
 Flight::start();
